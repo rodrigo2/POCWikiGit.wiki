@@ -1,15 +1,15 @@
 O projeto tem apenas uma classe chamada: ClassePOCWikiGIt com um método: metodoExistenteBranchB
 **teste de tabela**
-Markdown | Less | Pretty
---- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
-**teste de tabela 2**
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+<table>
+  <tr>
+    <th>Coluna 1<br></th>
+    <th>Coluna 2<br></th>
+  </tr>
+  <tr>
+    <td>Valor 1<br></td>
+    <td>Valor 2<br></td>
+  </tr>
+</table>
 **teste de imagem**
 Modo 1
 [[resources/Documentacao-do-Projeto-POC-Wiki-Git/ok.jpg|alt=deu certo]]
