@@ -25,7 +25,7 @@ _Lista dos Casos de Uso do Módulo 1_
 _Recomendado agrupar por contextos, quando a lista for muito extensa_
 
  - [Caso de Uso  1 do Módulo 1](Caso-de-Uso-1-do-Modulo-1)
- - [Caso de Uso  1 do Módulo 1](Modulo_1/Casos_de_Uso/Caso-de-Uso-1-do-Modulo-1.md)
+ - [Caso de Uso  1 do Módulo 1](Casos_de_Uso/Caso-de-Uso-1-do-Modulo-1.md)
  - [Caso de Uso  2 do Módulo 1](funcionalidade-1)
  - Contexto XYZ
 	 - [Caso de Uso do  do Módulo 1](funcionalidade-1)
