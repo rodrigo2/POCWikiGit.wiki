@@ -19,7 +19,7 @@ O projeto tem apenas uma classe chamada: ClassePOCWikiGIt com um método: metodo
 [[resources/Documentação-do-Projeto-POC-Wiki-Git/ok.jpg|alt=deu certo]]
 
 **endereço relativo 2**
-![text](resources/Documentação-do-Projeto-POC-Wiki-Git/ok.jpg)
+![text](ok.jpg)
 
 **endereço absoluto**
 ![text](https://github.com/rodrigo2/POCWikiGit/wiki/resources/Documentacao-do-Projeto-POC-Wiki-Git/ok.jpg)
