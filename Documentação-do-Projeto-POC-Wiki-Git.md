@@ -1,4 +1,9 @@
 O projeto tem apenas uma classe chamada: ClassePOCWikiGIt com um método: metodoExistenteBranchB
+**teste de tabela**
+Markdown | Less | Pretty
+--- | --- | ---
+*Still* | `renders` | **nicely**
+1 | 2 | 3
 **teste de imagem**
 Modo 1
 [[resources/Documentacao-do-Projeto-POC-Wiki-Git/ok.jpg|alt=deu certo]]
