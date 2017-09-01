@@ -9,7 +9,7 @@
  - [Módulo 2](link-para-pagina-de-arquitetura)
  	 - [Funcionalidades](link-para-pagina-de-arquitetura)
  - [Módulo N](link-para-pagina-de-arquitetura)
- - [How-to Técnico](Home.md)
+ - [How-to Técnico](Home)
 
 ## 
 
